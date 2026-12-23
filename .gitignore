@@ -1,0 +1,8 @@
+catboost_info/
+__pycache__/
+*.py[cod]
+*.ipynb_checkpoints/
+*.png
+*.tsv
+Untitled
+Untitled*
